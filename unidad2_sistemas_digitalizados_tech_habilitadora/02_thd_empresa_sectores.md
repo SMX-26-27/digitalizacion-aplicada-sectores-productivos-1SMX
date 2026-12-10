@@ -22,16 +22,18 @@ La diferencia entre un sistema **clásico** y uno **digitalizado** no está en l
 
 Una empresa se organiza en **unidades funcionales** o departamentos. Cada una tiene su función, pero todas deben trabajar **alineadas con el mismo objetivo**: dar al cliente un buen producto o servicio con el menor coste posible.
 
-|        Unidad funcional         | ¿Qué hace?                                    | THD que suele usar                                  | Ejemplo                                         |
-| :-----------------------------: | :-------------------------------------------- | :-------------------------------------------------- | :---------------------------------------------- |
-|            Dirección            | Fija objetivos y toma decisiones estratégicas | Big Data, cuadros de mando (_dashboards_)           | Ver en una pantalla las ventas y costes del día |
-|   Compras / aprovisionamiento   | Compra materiales y gestiona proveedores      | ERP, IA de previsión de demanda                     | El sistema pide material solo cuando queda poco |
-|    Producción / operaciones     | Fabrica el producto o presta el servicio      | IoT, automatización, robots, gemelo digital         | Una línea que se ajusta sola al pedido          |
-|       Logística y almacén       | Guarda y mueve mercancías                     | RFID, robots móviles, GPS                           | Saber en tiempo real qué hay en cada estantería |
-| Comercial y atención al cliente | Vende, hace publicidad y atiende dudas        | CRM, comercio electrónico, chatbots, redes sociales | Un chatbot resuelve dudas fuera de horario      |
-|    Administración y finanzas    | Facturas, pagos, impuestos, nóminas           | ERP, factura electrónica, automatización            | Las facturas se generan y envían solas          |
-|        Recursos humanos         | Selecciona, forma y organiza al personal      | Plataformas de formación en línea, RV               | Formar en una máquina con gafas de RV           |
-|     Sistemas / informática      | Mantiene equipos, redes y seguridad           | Nube, ciberseguridad, monitorización                | Detectar un ataque antes de que cause daños     |
+Como ejemplo, piensa en una **empresa de servicios informáticos** que desarrolla aplicaciones, aloja las webs de sus clientes en sus servidores y les da soporte técnico:
+
+|        Unidad funcional         | ¿Qué hace?                                                               | THD que suele usar                                  | Ejemplo en una empresa informática                                                               |
+| :-----------------------------: | :----------------------------------------------------------------------- | :-------------------------------------------------- | :----------------------------------------------------------------------------------------------- |
+|            Dirección            | Fija objetivos y toma decisiones estratégicas                            | Big Data, cuadros de mando (_dashboards_)           | Ver en una pantalla cuántas incidencias se resuelven al día y qué clientes dan más beneficio     |
+|   Compras / aprovisionamiento   | Compra equipos, licencias y servicios a los proveedores                  | ERP, IA de previsión de demanda                     | Saber con antelación cuántos portátiles y licencias hará falta comprar para los nuevos contratos |
+|    Producción / operaciones     | Presta el servicio: desarrolla aplicaciones, instala equipos, aloja webs | Nube, automatización, IA generativa                 | Crear un servidor nuevo para un cliente en minutos con una plantilla automática                  |
+|       Logística y almacén       | Guarda los equipos y los lleva a los clientes                            | Códigos de barras o RFID, GPS                       | Saber qué portátil tiene cada técnico y en qué cliente está instalado                            |
+| Comercial y atención al cliente | Vende, hace publicidad y atiende dudas                                   | CRM, chatbots, comercio electrónico, redes sociales | Un chatbot responde las dudas sencillas («¿cómo cambio mi contraseña?») fuera de horario         |
+|    Administración y finanzas    | Facturas, pagos, impuestos, nóminas                                      | ERP, factura electrónica, automatización            | Las cuotas mensuales de mantenimiento se facturan y cobran solas                                 |
+|        Recursos humanos         | Selecciona, forma y organiza al personal                                 | Plataformas de formación en línea, RV               | Los técnicos nuevos se forman con cursos en línea y certificaciones (Cisco, Microsoft…)          |
+| Sistemas / informática interna  | Mantiene los equipos, redes y seguridad de la propia empresa             | Ciberseguridad, monitorización, copias en la nube   | Detectar un intento de ataque a los servidores antes de que cause daños                          |
 
 ### ¿Qué significa que estén "alineadas"?
 
